@@ -1,0 +1,17 @@
+camera_params:
+  image_topic: "/camera/color/image_raw"
+
+  img_w: 640
+  img_h: 480
+
+  distortion_parameters:
+    k1: 0.0
+    k2: 0.0
+    p1: 0.0
+    p2: 0.0
+
+  projection_parameters:
+    fx: 6.141507568359375e+02
+    fy: 6.142086791992188e+02
+    cx: 3.224935607910156e+02
+    cy: 2.4351528930664062e+02

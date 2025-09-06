@@ -1,0 +1,7 @@
+<launch>
+
+  <rosparam command="load" file="$(find spline_est)/params/rs_d435i.yaml"/>
+  <rosparam command="load" file="$(find spline_est)/params/aruco_detector_params.yaml"/>
+  <node name="aruco_detector" pkg="spline_est" type="aruco_detector" output="screen"/>
+  
+</launch>

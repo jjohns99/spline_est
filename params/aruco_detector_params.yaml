@@ -1,0 +1,4 @@
+aruco_detector_params:
+
+  marker_size: 0.186 # marker height/width in meters
+  draw_poses: true # draw detected poses and publish
